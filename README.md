@@ -138,5 +138,5 @@ Always up for talking identity graphs, intent data, or DataFusion war stories.
 ---
 
 <p align="center">
-  <sub>This profile automatically updates every 3 hours | Last refresh: Tuesday, December 1 at 6:02 AM CST</sub>
+  <sub>This profile automatically updates every 3 hours | Last refresh: Tuesday, December 1 at 9:02 AM CST</sub>
 </p>
