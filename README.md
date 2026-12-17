@@ -59,7 +59,7 @@ I'm the CTO of [Delivr.ai](https://www.delivr.ai). We resolve B2B intent down to
                 
                     <li>
                         <a href="https://www.delivr.ai/engineering/rebuilding-the-intent-graph-every-day"><b>We rebuild the intent graph from scratch every day</b></a> on August 25, 2026
-                        <br /><i>Over 1.2 billion person-topic intent signals across roughly 27 million people and 2 million companies, thrown away and rebuilt whole every 24 hours. For a signal that decays in days, freshness is not a cadence choice. It is an accuracy claim.</i>
+                        <br /><i>Over 1.2 billion person-topic intent signals, thrown away and rebuilt whole every 24 hours. For a signal that decays in days, freshness is not a cadence choice. It is an accuracy claim.</i>
                     </li>
                 
                     <li>
@@ -138,5 +138,5 @@ Always up for talking identity graphs, intent data, or DataFusion war stories.
 ---
 
 <p align="center">
-  <sub>This profile automatically updates every 3 hours | Last refresh: Thursday, December 17 at 12:01 AM CST</sub>
+  <sub>This profile automatically updates every 3 hours | Last refresh: Thursday, December 17 at 3:01 AM CST</sub>
 </p>
