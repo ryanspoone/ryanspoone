@@ -53,6 +53,11 @@ I'm the CTO of [Delivr.ai](https://www.delivr.ai). We resolve B2B intent down to
 
 <ul>
                     <li>
+                        <a href="https://www.delivr.ai/engineering/2026-in-review"><b>2026 in review: we closed the loop</b></a> on December 22, 2026
+                        <br /><i>We replaced the product and the cloud it runs on in the same year. What came out is one product that goes all the way around: see who is on your site, learn what they want, reach them, and see who comes back.</i>
+                    </li>
+                
+                    <li>
                         <a href="https://www.delivr.ai/engineering/agents-implement-humans-gate"><b>Agents implement, humans gate</b></a> on August 31, 2026
                         <br /><i>Agents write most of our first-pass code. Humans review every diff and perform every merge. The interesting part is not the agents. It is the harness that makes their output safe to ship.</i>
                     </li>
@@ -138,5 +143,5 @@ Always up for talking identity graphs, intent data, or DataFusion war stories.
 ---
 
 <p align="center">
-  <sub>This profile automatically updates every 3 hours | Last refresh: Wednesday, December 23 at 3:01 PM CST</sub>
+  <sub>This profile automatically updates every 3 hours | Last refresh: Wednesday, December 23 at 6:01 PM CST</sub>
 </p>
